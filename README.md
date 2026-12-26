@@ -1,10 +1,19 @@
 # Car-OBD-Diagnostics
 
+> [!IMPORTANT]
+> **DISCONTINUED — this project is no longer actively maintained.**
+>
+> Active development is moving to **Bosvoro Garage**, a native iOS vehicle management and OBD-II diagnostics application under the Bosvoro Automotive brand.
+>
+> Planned successor repository: [JeffreyBoszhard/bosvoro-garage](https://github.com/JeffreyBoszhard/bosvoro-garage). The successor is still in development (Beta), and this link may not be publicly accessible yet. An App Store release has not been announced.
+>
+> The existing Python/Flask project remains available here for historical reference. No further updates, bug fixes or support are planned for this legacy project. The original source code and GPL-3.0 license remain unchanged.
+
 A Python and Flask based OBD-II workshop scanner dashboard for reading live ECU data, diagnostic trouble codes, readiness information, freeze-frame data, vehicle details and a local car journal through a USB or Bluetooth OBD adapter.
 
 The dashboard is built to look and work like a professional diagnostic scan tool: an instrument housing, modules per scanner function, mono readouts for live values, real status LEDs, and smooth animations that follow a Light/Dark/Auto theme. All data stays on your own machine in a single local `.db` file.
 
-Current version: `v0.9.1`
+Last documented legacy version: `v0.9.1`
 
 ## Features
 
